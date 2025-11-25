@@ -1,0 +1,8 @@
+Program Test4;
+Var x : Integer;
+Begin
+  x := 5;
+  x ! 3;
+  y @ 7;
+  z # 9;
+End.

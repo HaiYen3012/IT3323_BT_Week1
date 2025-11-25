@@ -1,0 +1,8 @@
+Program Test3;
+Const
+  c1 = 'A';
+  c2 = 'AB';
+  c3 = '';
+  c4 = 'x;
+Begin
+End.

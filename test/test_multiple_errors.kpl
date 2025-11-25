@@ -1,0 +1,9 @@
+Program TestAllErrors;
+(* Unclosed comment
+Var
+  veryLongIdentifierNameExceedsLimit : Integer;
+  ch1 = 'AB';
+Begin
+  x ! y;
+  num := 12345678901;
+End.

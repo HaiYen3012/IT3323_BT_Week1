@@ -1,0 +1,5 @@
+Program Test1;
+(* This is a comment without closing
+Begin
+  x := 5;
+End.
